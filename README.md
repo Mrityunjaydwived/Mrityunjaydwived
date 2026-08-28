@@ -542,15 +542,15 @@ Interactive portfolio • Projects • Skills • Experience • Contact
 
 <div align="center">
 
-<a href="https://linkedin.com/in/mrityunjaydwived09">
+<a href="[https://linkedin.com/in/mrityunjaydwived09](https://www.linkedin.com/in/mrityunjaydwivedi09)">
 <img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://youtube.com/@MrityunjayDwivedi-i9s">
+<a href="https://www.youtube.com/@MrMrityunjayDwivedi">
 <img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
 </a>
 
-<a href="mailto:prepwithmrityunjay@gmail.com">
+<a href="https://mrityunjaydwived.github.io/portfolio-3d/#/contact">
 <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
