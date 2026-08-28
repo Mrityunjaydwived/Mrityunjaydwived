@@ -1,133 +1,541 @@
-<!-- VISUAL ELEMENT 1: 3D Animated Hero Header -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FFCC:0055FF&height=250&section=header&text=Mrityunjay%20Dwivedi&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ffffff&desc=Full%20Stack%20Engineer%20|%20AI/ML%20Developer&descAlignY=55&descSize=20" width="100%" />
-</div>
 
-<!-- VISUAL ELEMENT 2: Animated Cyberpunk Console Typing -->
-<div align="center">
-  <a href="https://mrityunjaydwived.github.io/portfolio-3d/">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=22&pause=1000&color=00FFCC&center=true&vCenter=true&width=800&lines=%E2%96%B6_Initializing+System...;%E2%96%B6_Loading+AI%2FML+Models...;%E2%96%B6_Connecting+Backend+Architecture...;%E2%96%B6_Welcome+to+my+Digital+Portfolio!" alt="Typing Console" />
-  </a>
-</div>
+<!-- ═══════════════════════════════════════════════════════════════════ -->
 
-<br/>
+<!-- 3D SYSTEM HEADER -->
 
-<!-- VISUAL ELEMENT 3: Interactive Call-To-Action Button -->
-<div align="center">
-  <a href="https://mrityunjaydwived.github.io/portfolio-3d/" target="_blank">
-    <img src="https://img.shields.io/badge/%F0%9F%8C%90_ENTER_MY_3D_PORTFOLIO-000000?style=for-the-badge&logo=Web&logoColor=00FFCC" alt="3D Portfolio Link" />
-  </a>
-</div>
+<!-- ═══════════════════════════════════════════════════════════════════ -->
 
-<br/><br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:0055FF,100:00FFCC&height=280&section=header&text=MRITYUNJAY%20DWIVEDI&fontSize=48&fontAlignY=38&animation=twinkling&fontColor=ffffff&desc=COMPUTER%20SCIENCE%20ENGINEER%20%7C%20AI%20%2B%20FULL-STACK%20DEVELOPER&descAlignY=58&descSize=17" width="100%"/>
 
-<!-- VISUAL ELEMENT 4: Glassmorphism "About Me" UI Card -->
-<h2 align="center">👨‍💻 About Me</h2>
-<table border="1" bordercolor="#00FFCC" width="100%" style="background-color: #0d1117;">
-  <tr>
-    <td width="100%" style="padding: 20px; text-align: center;">
-      <p>I am a <b>Full Stack Engineer</b> and <b>AI/ML Developer</b> dedicated to building end-to-end intelligent systems. I thrive at the intersection of complex <b>Machine Learning</b>, robust <b>Backend Systems</b>, and engaging <b>User-Facing Applications</b>.</p>
-      <p><i>"I can debug a neural network with 94% training accuracy — but still spend hours figuring out why CSS won’t center a div."</i></p>
-    </td>
-  </tr>
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&pause=900&color=00FFCC&center=true&vCenter=true&width=900&lines=%3E+BOOTING+MRITYUNJAY.OS...;%3E+INITIALIZING+AI%2FML+ENGINE...;%3E+LOADING+FULL-STACK+ARCHITECTURE...;%3E+CONNECTING+FRONTEND+%E2%86%94+BACKEND...;%3E+SYSTEM+ONLINE+%E2%9C%93;%3E+WELCOME+TO+MY+DIGITAL+UNIVERSE." alt="System Console"/>
+
+<br><br>
+
+<a href="https://mrityunjaydwived.github.io/portfolio-3d/">
+<img src="https://img.shields.io/badge/%E2%9C%A6%20ENTER%20THE%203D%20UNIVERSE-00FFCC?style=for-the-badge&logoColor=050816&labelColor=050816" />
+</a>
+
+ 
+
+<a href="https://linkedin.com/in/mrityunjaydwived09">
+<img src="https://img.shields.io/badge/CONNECT-LINKEDIN-0055FF?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br><br>
+
+<!-- 3D-LIKE STATUS PANEL -->
+
+<table>
+<tr>
+<td align="center">
+
+### ◈ SYSTEM STATUS
+
+`● ONLINE`
+
+</td>
+<td align="center">
+
+### ◈ PRIMARY DOMAIN
+
+`AI × SOFTWARE`
+
+</td>
+<td align="center">
+
+### ◈ BUILD MODE
+
+`FULL STACK`
+
+</td>
+<td align="center">
+
+### ◈ CURRENT STATE
+
+`CREATING`
+
+</td>
+</tr>
 </table>
 
-<br/>
-
-<!-- VISUAL ELEMENT 5: Animated 3D Skill Icons Grid -->
-<h2 align="center">🛠️ Tech Arsenal & Skills</h2>
-<p align="center">Hover over the matrix to see the core technologies powering my builds.</p>
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,r,scikit,pandas,numpy,opencv&theme=dark" /><br><br>
-    <img src="https://skillicons.dev/icons?i=js,react,tailwind,bootstrap,html,css,flutter&theme=dark" /><br><br>
-    <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,fastapi,java,cpp&theme=dark" /><br><br>
-    <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,git,github,postman&theme=dark" />
-  </a>
 </div>
 
-<br/>
+<br>
 
-<!-- VISUAL ELEMENT 6: Services/Offerings Table -->
-<h2 align="center">⚙️ My Services</h2>
-<table border="0" width="100%">
-  <tr align="center">
-    <td width="33%">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Brain.png" alt="Brain" width="50" />
-      <h3>AI / ML Development</h3>
-      <p>Designing CNNs, deep learning models, and optimizing algorithms for maximum accuracy (e.g., PyTorch/TensorFlow).</p>
-    </td>
-    <td width="33%">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Laptop.png" alt="Laptop" width="50" />
-      <h3>Full-Stack Architecture</h3>
-      <p>Building scalable web apps using React, Node.js, and databases, creating seamless user experiences.</p>
-    </td>
-    <td width="33%">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Satellite%20Antenna.png" alt="Antenna" width="50" />
-      <h3>System Integration</h3>
-      <p>Deploying AI models directly into cloud infrastructure and connecting them to real-time WebRTC systems.</p>
-    </td>
-  </tr>
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<!-- HOLOGRAPHIC INTRO -->
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<h2 align="center">╔═══ ◈ DIGITAL IDENTITY ◈ ═══╗</h2>
+
+<div align="center">
+
+```text
+┌─────────────────────────────────────────────────────────────┐
+│                                                             │
+│   MRITYUNJAY DWIVEDI                                       │
+│   ─────────────────────────────────────────────────────     │
+│                                                             │
+│   Computer Science Engineer                                │
+│   AI / ML Developer                                        │
+│   Full-Stack Engineer                                      │
+│                                                             │
+│   I build intelligent systems where                        │
+│   MACHINE INTELLIGENCE meets SOFTWARE ENGINEERING.         │
+│                                                             │
+└─────────────────────────────────────────────────────────────┘
+```
+
+</div>
+
+<br>
+
+<table width="100%">
+<tr>
+<td width="55%" valign="top">
+
+### 🧠 WHO AM I?
+
+I'm a **Computer Science Engineer** focused on building intelligent, scalable and user-focused digital systems.
+
+My work sits at the intersection of:
+
+**Artificial Intelligence**
+↓
+**Machine Learning**
+↓
+**Backend Architecture**
+↓
+**Modern Frontend Engineering**
+↓
+**Cloud & Deployment**
+
+I enjoy taking an idea from **model → API → application → deployment**.
+
+</td>
+
+<td width="45%" align="center">
+
+### ⚡ CORE MATRIX
+
+```text
+        ┌───────────────┐
+        │   AI / ML     │
+        └───────┬───────┘
+                │
+        ┌───────▼───────┐
+        │   PYTHON      │
+        └───────┬───────┘
+                │
+      ┌─────────▼─────────┐
+      │  BACKEND SYSTEMS  │
+      └─────────┬─────────┘
+                │
+        ┌───────▼───────┐
+        │    WEB UI     │
+        └───────┬───────┘
+                │
+        ┌───────▼───────┐
+        │    CLOUD      │
+        └───────────────┘
+```
+
+</td>
+</tr>
 </table>
 
-<br/>
+<br>
 
-<!-- VISUAL ELEMENT 7: Interactive Project Showcase Cards -->
-<!-- Note: Replace "YOUR_REPO_NAME" with actual repos if you want them to display correctly -->
-<h2 align="center">🚀 Featured Projects</h2>
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<!-- 3D TECH STACK -->
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<h2 align="center">◈ TECHNOLOGY DIMENSION</h2>
+
+<p align="center">
+The tools I use to transform ideas into intelligent products.
+</p>
+
 <div align="center">
-  <a href="https://github.com/prepwithmrityunjay">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=prepwithmrityunjay&repo=prepwithmrityunjay&theme=tokyonight&border_color=00FFCC" width="48%" />
-  </a>
-  <!-- Swap out 'prepwithmrityunjay' for your actual Melanoma CNN repo name below -->
-  <a href="https://github.com/prepwithmrityunjay">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=prepwithmrityunjay&repo=portfolio-3d&theme=tokyonight&border_color=00FFCC" width="48%" />
-  </a>
-</div>
-<p align="center"><b>🔭 Spotlight:</b> Currently optimizing a <b>CNN-based Melanoma Classification system</b> (PyTorch) using data augmentation on the ISIC dataset.</p>
 
-<br/>
+### 🤖 AI / MACHINE LEARNING
 
-<!-- VISUAL ELEMENT 8: 3D Donut Chart (Top Languages) -->
-<!-- VISUAL ELEMENT 9: Glowing Stats Card -->
-<h2 align="center">📊 GitHub Analytics</h2>
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=prepwithmrityunjay&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=00FFCC&icon_color=00FFCC" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prepwithmrityunjay&theme=tokyonight&hide_border=true&layout=donut&title_color=00FFCC" width="48%" />
-</div>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,pandas,numpy,r&theme=dark" />
 
-<br/>
+<br><br>
 
-<!-- VISUAL ELEMENT 10: Gamified GitHub Trophies -->
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=prepwithmrityunjay&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" width="100%" />
-</div>
+### 🌐 FRONTEND ENGINEERING
 
-<br/>
+<img src="https://skillicons.dev/icons?i=js,react,html,css,tailwind,bootstrap&theme=dark" />
 
-<!-- VISUAL ELEMENT 11: Dynamic Quote API -->
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="70%" />
-</div>
+<br><br>
 
-<br/>
+### ⚙️ BACKEND / DATABASE
 
-<!-- VISUAL ELEMENT 12: Interactive Contact Section & Animated Footer -->
-<h2 align="center">📬 Contact & Connect</h2>
-<div align="center">
-  <a href="https://linkedin.com/in/mrityunjaydwivedi09"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://youtube.com/@MrityunjayDwivedi-i9s"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=YouTube&logoColor=white" alt="YouTube"></a>
-  <a href="mailto:prepwithmrityunjay@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql,firebase,java,cpp&theme=dark" />
+
+<br><br>
+
+### ☁️ CLOUD / DEVOPS
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,git,github,postman&theme=dark" />
+
 </div>
 
-<br/>
+<br>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<!-- 3D ARCHITECTURE -->
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<h2 align="center">◈ HOW I BUILD</h2>
 
 <div align="center">
-  <a href="https://visitcount.itsvg.in">
-    <img src="https://visitcount.itsvg.in/api?id=prepwithmrityunjay&icon=3&color=6" alt="Visitor Counter" />
-  </a>
+
+```text
+                    ┌─────────────────────┐
+                    │       IDEA          │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │   DATA / RESEARCH   │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+              ┌────────────────────────────────┐
+              │          AI / ML ENGINE        │
+              │                                │
+              │  PyTorch • TensorFlow • CV     │
+              └───────────────┬────────────────┘
+                              │
+                              ▼
+                    ┌─────────────────────┐
+                    │     API LAYER       │
+                    │ FastAPI • Node.js   │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │   WEB APPLICATION   │
+                    │ React • JS • CSS     │
+                    └──────────┬──────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │ CLOUD / DEPLOYMENT  │
+                    │ AWS • GCP • Docker   │
+                    └─────────────────────┘
+```
+
 </div>
 
+<br>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<!-- PROJECT HOLOGRAMS -->
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<h2 align="center">◈ PROJECT HOLOGRAMS</h2>
+
+<p align="center">
+A selection of systems, experiments and products I've worked on.
+</p>
+
+<table width="100%">
+<tr>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🌌 3D DIGITAL PORTFOLIO</h3>
+
+<p align="center">
+<b>Interactive Personal Portfolio</b>
+</p>
+
+<p align="center">
+A futuristic 3D portfolio experience designed to present my engineering work, technical identity and projects through an immersive interface.
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/3D-INTERFACE-00FFCC?style=flat-square&labelColor=050816"/>
+<img src="https://img.shields.io/badge/WEB-ENGINEERING-0055FF?style=flat-square&labelColor=050816"/>
+
+</p>
+
+<p align="center">
+<a href="https://mrityunjaydwived.github.io/portfolio-3d/">
+<img src="https://img.shields.io/badge/OPEN%20PORTFOLIO-%E2%86%92-00FFCC?style=for-the-badge&labelColor=050816"/>
+</a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🧬 MELANOMA CLASSIFICATION</h3>
+
+<p align="center">
+<b>CNN-Based Computer Vision System</b>
+</p>
+
+<p align="center">
+A deep-learning based image classification project exploring CNN architectures, image preprocessing and data augmentation for melanoma classification using the ISIC dataset.
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/PyTorch-AI-EE4C2C?style=flat-square"/>
+<img src="https://img.shields.io/badge/CNN-COMPUTER%20VISION-0055FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/ISIC-DATASET-00FFCC?style=flat-square"/>
+
+</p>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🏢 PROPTECH AI PLATFORM</h3>
+
+<p align="center">
+<b>AI-Powered Real Estate Architecture</b>
+</p>
+
+<p align="center">
+Enterprise-style platform architecture combining full-stack development, AI automation, real-time systems, authentication and scalable database design.
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/NEXT.JS-FULL%20STACK-000000?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI-AUTOMATION-00FFCC?style=flat-square"/>
+<img src="https://img.shields.io/badge/SUPABASE-DATABASE-3ECF8E?style=flat-square"/>
+
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">⚙️ ENGINEERING LAB</h3>
+
+<p align="center">
+<b>Experiments • Systems • Automation</b>
+</p>
+
+<p align="center">
+A continuous collection of experiments across Python, AI/ML, web development, APIs, automation, deployment and software engineering.
+</p>
+
+<p align="center">
+
+<img src="https://img.shields.io/badge/BUILD-EXPERIMENT-0055FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/LEARN-ITERATE-00FFCC?style=flat-square"/>
+
+</p>
+
+</td>
+
+</tr>
+</table>
+
+<br>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<!-- SERVICES -->
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<h2 align="center">◈ ENGINEERING CAPABILITIES</h2>
+
+<table width="100%">
+<tr>
+
+<td align="center" width="33%">
+
+## 🧠
+
+### AI / ML
+
+Machine learning systems, deep learning, computer vision and model experimentation.
+
+</td>
+
+<td align="center" width="33%">
+
+## 🧩
+
+### FULL STACK
+
+Modern frontend + backend applications with scalable architecture and APIs.
+
+</td>
+
+<td align="center" width="33%">
+
+## ☁️
+
+### DEPLOYMENT
+
+Cloud infrastructure, containers, CI/CD and production-oriented deployment.
+
+</td>
+
+</tr>
+</table>
+
+<br>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<!-- GITHUB 3D ANALYTICS -->
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<h2 align="center">◈ GITHUB TELEMETRY</h2>
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0055FF:00FFCC&height=120&section=footer" width="100%" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=prepwithmrityunjay&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=00FFCC&icon_color=00FFCC" width="49%"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prepwithmrityunjay&layout=donut&theme=tokyonight&hide_border=true&title_color=00FFCC" width="49%"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=prepwithmrityunjay&theme=tokyonight&hide_border=true&ring=00FFCC&fire=00FFCC&currStreakLabel=00FFCC" width="70%"/>
+
+</div>
+
+<br>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<!-- CONTRIBUTION WAVE -->
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<h2 align="center">◈ CONTRIBUTION MATRIX</h2>
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=prepwithmrityunjay&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" width="100%"/>
+
+</div>
+
+<br>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<!-- PHILOSOPHY -->
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<h2 align="center">◈ DEVELOPMENT PHILOSOPHY</h2>
+
+<div align="center">
+
+```text
+┌──────────────────────────────────────────────────────┐
+│                                                      │
+│   BUILD        →       TEST       →      IMPROVE     │
+│      ▲                                  │            │
+│      │                                  ▼            │
+│   LEARN        ←       DEPLOY      ←    ITERATE      │
+│                                                      │
+└──────────────────────────────────────────────────────┘
+```
+
+### "Don't just build software. Build systems that matter."
+
+</div>
+
+<br>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<!-- 3D PORTFOLIO CTA -->
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+## 🌐 ENTER MY DIGITAL UNIVERSE
+
+<a href="https://mrityunjaydwived.github.io/portfolio-3d/">
+
+<img src="https://img.shields.io/badge/%E2%9C%A6%20LAUNCH%203D%20PORTFOLIO%20%E2%9C%A6-050816?style=for-the-badge&logo=googlechrome&logoColor=00FFCC&labelColor=0055FF"/>
+
+</a>
+
+<br><br>
+
+<sub>
+Interactive portfolio • Projects • Skills • Experience • Contact
+</sub>
+
+</div>
+
+<br>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<!-- CONTACT -->
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<h2 align="center">◈ ESTABLISH CONNECTION</h2>
+
+<div align="center">
+
+<a href="https://linkedin.com/in/mrityunjaydwived09">
+<img src="https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://youtube.com/@MrityunjayDwivedi-i9s">
+<img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+
+<a href="mailto:prepwithmrityunjay@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=prepwithmrityunjay&label=VISITORS&color=00ffcc&style=for-the-badge"/>
+
+</div>
+
+<br>
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<!-- FOOTER -->
+
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0055FF,50:00FFCC,100:050816&height=150&section=footer" width="100%"/>
+
 </div>
