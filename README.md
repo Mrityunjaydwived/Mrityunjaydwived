@@ -1,162 +1,105 @@
+<!-- 3D / Animated Banner -->
 <div align="center">
-  <!-- 3D Floating Developer Animation -->
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Alien%20Monster.png" alt="3D Alien" width="50" height="50" />
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" alt="3D Coding Animation" width="250" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Mrityunjay's%20Digital%20Universe&fontSize=45&fontAlignY=35&animation=twinkling&fontColor=ffffff" width="100%" />
+</div>
 
-  <h1>👋 Hi, I'm Mrityunjay!</h1>
-  
-  <!-- Animated Typing SVG -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2196F3&center=true&vCenter=true&random=false&width=500&lines=Full+Stack+Engineer;AI+%2F+ML+Developer;Building+Intelligent+Systems" alt="Typing SVG" />
+<!-- Animated Typing Console -->
+<div align="center">
+  <a href="https://mrityunjaydwived.github.io/portfolio-3d/">
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=1000&color=00FFCC&center=true&vCenter=true&width=600&lines=%3E_System.init();%3E_Loading+Full-Stack+Engineer...;%3E_Initializing+AI%2FML+Models...;%3E_Welcome+to+my+3D+Portfolio" alt="Typing Console" />
   </a>
-  <br/>
-  
-  <p>
-    <b>Full Stack Engineer</b> and <b>AI/ML Developer</b> working at the intersection of machine learning, backend systems, and user-facing applications.
-  </p>
+</div>
 
-  <!-- Socials -->
-  <a href="https://linkedin.com/in/mrityunjaydwivedi09"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://youtube.com/@MrityunjayDwivedi-i9s"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<br/>
+
+<div align="center">
+  <p align="center">
+    <b>Full Stack Engineer</b> • <b>AI/ML Developer</b> • <b>3D Web Enthusiast</b><br/>
+    <i>Building scalable web apps and intelligent deep learning systems.</i>
+  </p>
+  
+  <a href="https://mrityunjaydwived.github.io/portfolio-3d/" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_Visit_My_3D_Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=00FFCC" alt="Portfolio" />
+  </a>
+  <a href="https://linkedin.com/in/mrityunjaydwivedi09"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:prepwithmrityunjay@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </div>
 
-<br/>
-<hr>
+<br/><br/>
 
-<div align="center">
-  <h2> 💫 About Me & What I Do </h2>
-</div>
+<!-- UI/UX Dashboard Layout using tables -->
+<table border="1" bordercolor="#333333" width="100%" style="background-color: #0d1117;">
+  <tr valign="top">
+    <!-- Left Column -->
+    <td width="50%" style="padding: 20px;">
+      <h2 align="center">🛸 <code>Core.System.Status</code></h2>
+      <hr/>
+      <p><b>🔭 Current Mission:</b><br/> 
+      Architecting a <b>CNN-based Melanoma Classification system</b> (PyTorch), optimizing model evaluation, and scaling hyperparameter tuning.</p>
+      
+      <p><b>🌱 Active Upgrades:</b><br/> 
+      Advanced deep learning optimization, scalable backend architectures, and embedding ML models into 3D web platforms.</p>
 
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔭 Current Focus</h3>
-      <p>Building a <b>CNN-based Skin Cancer (Melanoma) Classification system</b> using <b>PyTorch</b>. I'm focusing on improving accuracy through data augmentation, hyperparameter tuning, and robust model evaluation on the ISIC dataset.</p>
+      <p><b>⚡ Error Logs:</b><br/> 
+      <i>Warning:</i> Neural network trained at 94% accuracy, but still debugging why CSS `flex-direction` isn't centering a div.</p>
     </td>
-    <td width="50%" valign="top">
-      <h3>🌱 Currently Learning</h3>
+    
+    <!-- Right Column -->
+    <td width="50%" style="padding: 20px;">
+      <h2 align="center">🤝 <code>Collaborate.exe</code></h2>
+      <hr/>
+      <p><b>Looking to team up on:</b></p>
       <ul>
-        <li>Advanced deep learning optimization</li>
-        <li>Scalable backend architectures for AI apps</li>
-        <li>ML integration with scalable web platforms</li>
+        <li>Open-source AI & Deep Learning projects.</li>
+        <li>Integrating Python-based ML into modern Full-Stack apps.</li>
+        <li>Real-time WebRTC and automation systems.</li>
       </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤝 Looking to Collaborate</h3>
-      <ul>
-        <li>Open-source AI / ML projects</li>
-        <li>Full-stack apps integrating ML models</li>
-        <li>Real-time systems or automation (Python)</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ Fun Fact</h3>
-      <p>I can debug a neural network with <b>94% training accuracy</b> — but still spend hours figuring out why CSS won’t center a div. 😅</p>
+      <p><b>Drop a message about:</b></p>
+      <p><code>TensorFlow / PyTorch</code> • <code>React / Node.js</code> • <code>Computer Vision</code></p>
     </td>
   </tr>
 </table>
 
-<hr>
+<br/><br/>
+
+<h2 align="center">🛠️ <code>Tech.Arsenal</code></h2>
+<p align="center"><i>Hovering over the matrix of tools I use to build scalable systems.</i></p>
 
 <div align="center">
-  <h2> 💻 Tech Stack & Tools </h2>
-  <p><i>Click to expand categories!</i></p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,r,pandas,opencv,scikit&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,bootstrap,flutter&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase,fastapi&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,git,github&theme=dark" />
 </div>
 
-<!-- Collapsible Tech Stack for Better UX -->
-<details>
-  <summary><b>🌍 Programming Languages</b></summary><br/>
-  <div align="center">
-    <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" />
-    <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-    <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" />
-    <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
-    <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-    <img src="https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white" />
-    <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" />
-  </div>
-</details>
+<br/><br/>
 
-<details>
-  <summary><b>🧠 AI, Machine Learning & Data</b></summary><br/>
-  <div align="center">
-    <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" />
-    <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" />
-    <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-    <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />
-    <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />
-    <img src="https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black" />
-    <img src="https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white" />
-  </div>
-</details>
-
-<details>
-  <summary><b>🌐 Full Stack Development</b></summary><br/>
-  <div align="center">
-    <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
-    <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
-    <img src="https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" />
-    <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" />
-    <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-    <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" />
-    <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" />
-    <img src="https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34" />
-  </div>
-</details>
-
-<details>
-  <summary><b>☁️ Cloud, DevOps & Tools</b></summary><br/>
-  <div align="center">
-    <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-    <img src="https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white" />
-    <img src="https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-    <img src="https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" />
-    <img src="https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white" />
-    <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
-    <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-  </div>
-</details>
-
-<br/>
-<hr>
+<h2 align="center">📈 <code>Data.Analytics</code></h2>
 
 <div align="center">
-  <h2> 📊 GitHub Analytics </h2>
-</div>
-
-<!-- Stats formatted in a grid for a cleaner dashboard look -->
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=prepwithmrityunjay&theme=ambient_gradient&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-    </td>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=prepwithmrityunjay&theme=ambient_gradient&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top Languages" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://nirzak-streak-stats.vercel.app/?user=prepwithmrityunjay&theme=ambient_gradient&hide_border=true" alt="GitHub Streak" />
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <h3>🏆 GitHub Trophies</h3>
-  <img src="https://github-profile-trophy.vercel.app/?username=prepwithmrityunjay&theme=date_night&no-frame=true&no-bg=false&margin-w=4" alt="Trophies" />
+  <!-- 3D/Neon styled GitHub Stats -->
+  <a href="https://github.com/prepwithmrityunjay">
+    <img src="https://github-readme-stats.vercel.app/api?username=prepwithmrityunjay&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=00FFCC&icon_color=00FFCC" width="48%" />
+  </a>
+  <a href="https://github.com/prepwithmrityunjay">
+    <img src="https://nirzak-streak-stats.vercel.app/?user=prepwithmrityunjay&theme=tokyonight&hide_border=true&title_color=00FFCC&icon_color=00FFCC" width="48%" />
+  </a>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=ambient_gradient" alt="Quote" />
+  <a href="https://github.com/prepwithmrityunjay">
+    <img src="https://github-profile-trophy.vercel.app/?username=prepwithmrityunjay&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" width="100%" />
+  </a>
 </div>
 
 <br/>
 
+<!-- Footer Footer / Visitor Count -->
 <div align="center">
-  <img src="https://visitcount.itsvg.in/api?id=prepwithmrityunjay&icon=1&color=1" alt="Profile Views" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=100&section=footer" width="100%" />
+  <br/>
+  <p><code>Unique IP Connections:</code></p>
+  <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=prepwithmrityunjay&icon=3&color=6" /></a>
 </div>
