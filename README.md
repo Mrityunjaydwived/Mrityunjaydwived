@@ -414,11 +414,15 @@ Cloud infrastructure, containers, CI/CD and production-oriented deployment.
 <div align="center">
 
 <a href="https://github.com/Mrityunjaydwived">
-<img src="https://github-readme-stats.vercel.app/api?username=Mrityunjaydwived&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="48%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mrityunjaydwived&theme=tokyonight" width="48%" alt="GitHub Statistics" />
+
 </a>
 
 <a href="https://github.com/Mrityunjaydwived">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mrityunjaydwived&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="48%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mrityunjaydwived&theme=tokyonight" width="48%" alt="Top Languages" />
+
 </a>
 
 <br><br>
