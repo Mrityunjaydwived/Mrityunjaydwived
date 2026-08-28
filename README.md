@@ -413,30 +413,24 @@ Cloud infrastructure, containers, CI/CD and production-oriented deployment.
 
 <div align="center">
 
-<img 
-src="https://github-readme-stats.vercel.app/api?username=Mrityunjaydwived&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=00FFCC&icon_color=00FFCC&text_color=FFFFFF" 
-width="48%"
-/>
+<a href="https://github.com/Mrityunjaydwived">
+<img src="https://github-readme-stats.vercel.app/api?username=Mrityunjaydwived&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="48%" />
+</a>
 
-<img 
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mrityunjaydwived&layout=donut&theme=tokyonight&hide_border=true&title_color=00FFCC&text_color=FFFFFF" 
-width="48%"
-/>
+<a href="https://github.com/Mrityunjaydwived">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mrityunjaydwived&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" width="48%" />
+</a>
 
-</div>
+<br><br>
 
-<br>
-
-<div align="center">
-
-<img 
-src="https://streak-stats.demolab.com?user=Mrityunjaydwived&theme=tokyonight&hide_border=true&ring=00FFCC&fire=00FFCC&currStreakLabel=00FFCC&sideLabels=FFFFFF&dates=FFFFFF" 
-width="70%"
-/>
+<a href="https://github.com/Mrityunjaydwived">
+<img src="https://streak-stats.demolab.com?user=Mrityunjaydwived&theme=tokyonight&hide_border=true" width="70%" />
+</a>
 
 </div>
 
 <br>
+
 
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
