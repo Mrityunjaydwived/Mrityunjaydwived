@@ -442,16 +442,42 @@ Cloud infrastructure, containers, CI/CD and production-oriented deployment.
 <!-- CONTRIBUTION WAVE -->
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
-
 <h2 align="center">◈ CONTRIBUTION MATRIX</h2>
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=prepwithmrityunjay&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8" width="100%"/>
+<a href="https://github.com/Mrityunjaydwived">
+
+<img 
+src="https://ghchart.rshah.org/00ffcc/Mrityunjaydwived" 
+alt="GitHub Contribution Graph"
+width="95%"
+/>
+
+</a>
+
+<br><br>
+
+<a href="https://github.com/Mrityunjaydwived">
+<img src="https://img.shields.io/github/followers/Mrityunjaydwived?style=for-the-badge&logo=github&label=FOLLOWERS" />
+</a>
+
+ 
+
+<a href="https://github.com/Mrityunjaydwived">
+<img src="https://img.shields.io/github/stars/Mrityunjaydwived?style=for-the-badge&logo=github&label=TOTAL%20STARS" />
+</a>
+
+ 
+
+<a href="https://github.com/Mrityunjaydwived">
+<img src="https://img.shields.io/github/repos/Mrityunjaydwived?style=for-the-badge&logo=github&label=REPOSITORIES" />
+</a>
 
 </div>
 
 <br>
+
 
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 
